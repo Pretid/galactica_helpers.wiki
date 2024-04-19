@@ -73,8 +73,9 @@ vim $HOME/.bash_profile
 export GN_DISCORD_WEBHOOK="PASTE YOUR DISCORD WEBHOOK URL HERE" 
 ```
 
+Example:
 
-
+![12 - BASHRC](https://github.com/Pretid/galactica_helpers/assets/165216797/efde03ec-7fe9-4478-979a-5f09d76fd548)
 
 
 
