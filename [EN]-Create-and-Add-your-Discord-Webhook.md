@@ -67,9 +67,10 @@
 # Use your preferred text editor (vi, vim, nano, etc...)
 
 vim $HOME/.bash_profile
-
+```
+```bash
+# $HOME/.bash_profile
 # Paste your Discord Webhook URL into the following variable
-
 export GN_DISCORD_WEBHOOK="PASTE YOUR DISCORD WEBHOOK URL HERE" 
 ```
 
