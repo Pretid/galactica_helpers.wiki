@@ -48,7 +48,7 @@
 
 ![8 - Create Webhook](https://github.com/Pretid/galactica_helpers/assets/165216797/e1db7b3e-597f-4098-9ca2-7de04d2086b4)
 ---
-9. Click the `New Webhook` button, this will create a new `Spidey Bot` (highlighted in orange)
+9. This will create a new `Spidey Bot` (highlighted in orange)
 
 ![9 - Create Webhook](https://github.com/Pretid/galactica_helpers/assets/165216797/f6ca500e-8509-4f55-a62a-ddb7a6aae8d6)
 ---
