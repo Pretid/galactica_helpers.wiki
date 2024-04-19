@@ -76,7 +76,7 @@ Exemple:
 
 ![12 - BASHRC](https://github.com/Pretid/galactica_helpers/assets/165216797/efde03ec-7fe9-4478-979a-5f09d76fd548)
 
-
+Vous êtes prêt à utiliser le Webhook Discord pour toute alerte de monitoring sur votre nœud Galactica !
 
 
 
