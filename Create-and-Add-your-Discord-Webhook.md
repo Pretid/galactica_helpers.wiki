@@ -39,19 +39,19 @@
 6. On your newly created `galactica-alerts` channel, click the icon to `Edit Channel`.
 
 ![6 - Edit Channel](https://github.com/Pretid/galactica_helpers/assets/165216797/55111593-3fb8-4ebb-8833-90d746558bce)
-
+---
 7. Click the `Integrations` tab.
 
 ![7 - Integrations](https://github.com/Pretid/galactica_helpers/assets/165216797/7ab4c242-e548-43f7-b8fb-21056ca80b6c)
-
+---
 8. Click the `Create Webhook` button.
 
 ![8 - Create Webhook](https://github.com/Pretid/galactica_helpers/assets/165216797/e1db7b3e-597f-4098-9ca2-7de04d2086b4)
-
+---
 9. Click the `New Webhook` button, this will create a new `Spidey Bot` (highlighted in orange)
 
 ![9 - Create Webhook](https://github.com/Pretid/galactica_helpers/assets/165216797/f6ca500e-8509-4f55-a62a-ddb7a6aae8d6)
-
+---
 10. Set the name of the webhook and channel and `Save your changes`
 
 ![10 - Create Webhook](https://github.com/Pretid/galactica_helpers/assets/165216797/780387d6-46d1-46d6-af01-8b94e2942b37)
@@ -60,7 +60,7 @@
 11. Click the `Copy Webhook URL` button to copy the webhook URL.
 
 ![11 - Copy Webhook URL](https://github.com/Pretid/galactica_helpers/assets/165216797/7b61dedb-708f-4b42-954a-d1c98dfaf16d)
-
+---
 12. Head over to your Galactica Node SSH Client and use your favorite text editor to edit your `$HOME/.bash_profile`
 
 ```bash
